@@ -13,7 +13,8 @@
 
 /*
  * Parts of this source file (mainly the Glk parts) are copyright 2011
- * Chris Spiegel.
+ * Chris Spiegel. These contributions are additionally licensed under
+ * the MIT license (see LICENSE.MIT).
  *
  * Some notes about the Glk version:
  *
